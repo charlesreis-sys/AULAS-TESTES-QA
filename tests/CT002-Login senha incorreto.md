@@ -23,5 +23,12 @@ Acesso não autorizado.
 Mensagem informando que a usuario ou senha nao foi encontrado
 
 Resdultado Obtido:
+Falha: permitiu acesso a tela principal mesmo com ssenha incorreta
 
 Evidência:
+
+<img width="1111" height="557" alt="image" src="https://github.com/user-attachments/assets/19c144bf-c863-4acb-98af-fb8cfbb40a23" />
+
+
+<img width="1847" height="842" alt="image" src="https://github.com/user-attachments/assets/8ec9d3bf-7000-4df3-bb90-f20770a0ee9f" />
+
