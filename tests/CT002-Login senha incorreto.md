@@ -9,9 +9,9 @@ Pré-condições:
 
 Dados de teste:
 
-- Nome: Flavio Santarelli
-- Email: flavio-teste@teste.com.br
-- Senha: 1234
+- Nome: teste
+- Email: teste@teste
+- Senha: 123
 
 Passos:
 
