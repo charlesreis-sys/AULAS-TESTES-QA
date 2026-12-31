@@ -10,7 +10,7 @@ Pré-condições:
 Dados de teste:
 
 - Nome: teste
-- Email: teste@teste
+- Email: teste@teste.com
 - Senha: 321
 
 Passos:
@@ -21,5 +21,7 @@ Passos:
 Resultado esperado:
 Acesso não autorizado.
 Mensagem informando que a usuario ou senha nao foi encontrado
+
+Resdultado Obtido:
 
 Evidência:
