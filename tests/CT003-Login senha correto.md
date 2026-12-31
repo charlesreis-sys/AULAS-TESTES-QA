@@ -28,7 +28,7 @@ Tarefa criada com sucesso.
 Tarefa aparecendo no painel com prioridade LOW.
 
 Resultado Obtido:
-cadsatro craiado com sucesso
+cadastro craiado com sucesso
 
 Evidência:
 <img width="1782" height="827" alt="image" src="https://github.com/user-attachments/assets/25b24473-2ace-4f49-b165-d273031b6de8" />
